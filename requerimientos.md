@@ -1,1 +1,14 @@
-EN PROGRESO
+| Código | Descripción | Rol | Usuario Funcional |
+| ------ | ----------- | --- | ----------------- |
+| RQ-01 | El sistema debe permitir a los usuarios crear nuevas tareas especificando detalles como el nombre, descripción, prioridad y fecha límite de la tarea. Los usuarios deben poder actualizar la información de una tarea existente y eliminar tareas cuando ya no sean necesarias. | @JuanPabloQ | Usuario |
+| RQ-02 | Cuando un usuario visualiza su lista de tareas, debe poder ver todas las tareas existentes con detalles como nombre, descripción, prioridad y fecha límite. La lista debe permitir ordenar y filtrar tareas por diferentes criterios como prioridad o fecha límite. | @JuanPabloQ | Usuario |
+| RQ-03 | El sistema debe permitir a los usuarios marcar una tarea como completada. Al marcarla como completada, la tarea debe ser removida de la lista de tareas pendientes y movida a una lista de tareas completadas. | @JuanPabloQ | Usuario |
+| RQ-04 | Los usuarios deben poder editar los detalles de una tarea existente, incluyendo el nombre, descripción, prioridad y fecha límite. Los cambios realizados deben reflejarse inmediatamente en la lista de tareas. | @JuanPabloQ | Usuario |
+| RQ-05 | El sistema debe permitir a los usuarios personalizar su avatar con opciones como cambiar la imagen, ajustar colores y añadir elementos decorativos. Las personalizaciones deben guardarse y aplicarse a la vista del perfil del usuario. | @JuanPabloQ | Usuario |
+| RQ-06 | Los usuarios deben poder desbloquear logros al completar tareas importantes o específicas. Cada logro desbloqueado debe otorgar recompensas y puntos extra al usuario. | @JuanPabloQ | Usuario |
+| RQ-07 | Los usuarios deben poder consultar los logros desbloqueados y ver una lista de logros disponibles para desbloquear. La consulta debe mostrar detalles como el nombre del logro, la fecha de desbloqueo y las recompensas obtenidas. | @JuanPabloQ | Usuario |
+| RQ-08 | El sistema debe permitir a los usuarios acumular puntos a medida que completan tareas y desbloquean logros. Los puntos acumulados deben reflejarse en el perfil del usuario y utilizarse para personalizar el avatar o desbloquear características adicionales. | @JuanPabloQ | Usuario |
+| RQ-09 | Los usuarios deben poder iniciar sesión en el sistema usando sus credenciales. La autenticación debe verificar el usuario y permitir el acceso a la lista de tareas, perfil y otras funcionalidades del sistema. | @JuanPabloQ | Usuario |
+| RQ-10 | El sistema debe permitir a los usuarios registrarse creando una nueva cuenta. El registro debe requerir información básica como nombre de usuario, correo electrónico y contraseña. | @JuanPabloQ | Usuario |
+| RQ-11 | Los usuarios deben poder ver y editar su perfil, que incluye información personal y preferencias. Las ediciones deben guardarse y reflejarse en la vista del perfil del usuario. | @JuanPabloQ | Usuario |
+| RQ-12 | El sistema debe permitir a los usuarios consultar el progreso de su avatar, mostrando estadísticas de evolución, logros obtenidos y cualquier otra métrica relevante. | @JuanPabloQ | Usuario |
