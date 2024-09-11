@@ -9,8 +9,7 @@
 | [CU07](CU07-Desbloquear-logro) | Desbloquear logro | Media |
 | [CU08](CU08-Consultar-logros) | Consultar logros | Baja |
 | [CU09](CU09-Acumular-puntos) | Acumular puntos | Alta |
-| [CU10](CU10-Progreso-del-avatar) | Progreso del avatar | Media |
-| [CU11](CU11-Iniciar-sesion) | Iniciar sesión | Alta |
-| [CU12](CU12-Registrarse) | Registrarse | Alta |
-| [CU13](CU13-Ver-perfil-del-usuario) | Ver perfil del usuario | Media |
-| [CU14](CU14-Consultar-progreso-del-avatar) | Consultar progreso del avatar | Baja |
+| [CU10](CU11-Iniciar-sesion) | Iniciar sesión | Alta |
+| [CU11](CU12-Registrarse) | Registrarse | Alta |
+| [CU12](CU13-Ver-perfil-del-usuario) | Ver perfil del usuario | Media |
+| [CU13](CU14-Consultar-progreso-del-avatar) | Consultar progreso del avatar | Baja |
