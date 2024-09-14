@@ -1,5 +1,5 @@
-| Código | Nombre | Complejidad| S1 | S2 | S3 |
-| ------ | ------ | -----------| .. | .. | .. |
+| Código | Nombre | Complejidad| 
+| ------ | ------ | -----------| 
 | [HU001](HU001) | Crear tarea |  
 | [HU002](HU002) | Ver lista de tareas | 
 | [HU003](HU003) | Completar tarea |   
