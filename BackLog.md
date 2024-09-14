@@ -12,4 +12,4 @@
 | [HU010](HU010) | Iniciar sesión | |
 | [HU011](HU011) | Registrarse | |
 | [HU012](HU012) | Ver perfil del usuario | |
-| [HU013](HU013) | Consultar progreso del avatar | |
+| [**HU013**](**HU013**) | **Consultar progreso del avatar** | |
